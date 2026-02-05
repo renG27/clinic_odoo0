@@ -1,0 +1,9 @@
+
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_clinic_clinic,clinic.clinic,model_clinic_clinic,,1,1,1,1
+access_clinic_patient,clinic.patient,model_clinic_patient,,1,1,1,1
+access_clinic_operating_hour,clinic.operating.hour,model_clinic_operating_hour,,1,1,1,1
+access_clinic_role,clinic.role,model_clinic_role,,1,1,1,1
+access_clinic_audit_log,clinic.audit.log,model_clinic_audit_log,,1,0,0,0
+access_clinic_doctor,clinic.doctor,model_clinic_doctor,,1,1,1,1
+access_clinic_room,clinic.room,model_clinic_room,,1,1,1,1
